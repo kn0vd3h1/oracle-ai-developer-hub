@@ -1,0 +1,10 @@
+{
+  "rules": {
+    "license-file-exists": {
+      "rule": "file-existence",
+      "args": {
+        "globs": ["LICENSE*"]
+      }
+    }
+  }
+}
